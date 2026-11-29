@@ -2,7 +2,7 @@
 # libraries
 assertj = "3.27.7" # https://mvnrepository.com/artifact/org.assertj/assertj-core
 junit = "6.1.3" # https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api
-mockito = "5.24.0"
+mockito = "5.25.0"
 
 # plugins
 kotlin = "2.4.21" # https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-stdlib
